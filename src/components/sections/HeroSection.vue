@@ -333,6 +333,12 @@ onBeforeUnmount(() => {
         <a href="#message" class="cta cta--ghost" @pointermove="magnet" @pointerleave="unmagnet">
           Ask me anything
         </a>
+        <div class="cta cta--ghost cta--resume" role="group" aria-label="Download resume">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          <span>Resume</span>
+          <a href="/Jann_Vega_Resume.pdf" class="cta__fmt" download>PDF</a>
+          <a href="/Jann_Vega_Resume.docx" class="cta__fmt" download>Word</a>
+        </div>
       </div>
     </div>
 
@@ -994,6 +1000,39 @@ $inout: cubic-bezier(0.76, 0, 0.24, 1);
     border: 1px solid color-mix(in srgb, #111113 14%, transparent);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
+
+    &:hover {
+      color: $ink;
+      background: $lime;
+      border-color: transparent;
+    }
+  }
+
+  // Split pill: the label isn't a link; each format chip is its own download.
+  &--resume {
+    gap: 8px;
+    padding: 0 8px 0 22px;
+
+    &:hover {
+      background: color-mix(in srgb, #fff 70%, transparent);
+      border-color: color-mix(in srgb, #111113 14%, transparent);
+    }
+
+    span { margin-right: 4px; }
+  }
+
+  &__fmt {
+    display: grid;
+    place-items: center;
+    height: 38px;
+    padding: 0 14px;
+    border-radius: $radius-full;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: $ink;
+    text-decoration: none;
+    border: 1px solid color-mix(in srgb, #111113 14%, transparent);
+    transition: background-color 0.25s ease, border-color 0.25s ease;
 
     &:hover {
       color: $ink;

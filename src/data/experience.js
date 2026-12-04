@@ -16,13 +16,16 @@ export const experience = [
   },
   {
     id: 2,
-    role: 'Search Engine Marketing Specialist',
+    role: 'Virtual Assistant',
     company: 'Geft Consultancy Services',
     location: '',
     period: 'January 2023 - August 2023',
     duration: '8 months',
     type: 'Contract',
-    highlights: [],
+    highlights: [
+      'Managed SEO content as content manager, optimising pages to improve search rankings.',
+      'Worked as a developer, building and maintaining website content and features.',
+    ],
   },
   {
     id: 3,
