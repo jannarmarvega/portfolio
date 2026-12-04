@@ -21,6 +21,7 @@
     "daisyui": "^5.7.16",
     "docx": "^9.7.1",
     "nodemailer": "^6.9.16",
+    "simple-icons": "^16.39.0",
     "vue": "^3.5.40"
   },
   "devDependencies": {
