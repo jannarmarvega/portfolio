@@ -35,8 +35,11 @@
 }
 
 @mixin section-title {
-  font-size: 2.5rem;
-  font-weight: 700;
+  font-family: $font-display;
+  font-size: 2.75rem;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
   color: $color-text-heading;
   text-align: center;
   margin-bottom: 16px;
@@ -47,7 +50,7 @@
     display: block;
     width: 60px;
     height: 4px;
-    background: linear-gradient(90deg, $color-gradient-start, $color-gradient-end);
+    background: var(--color-accent, #c6f432);
     border-radius: 2px;
     margin: 16px auto 0;
   }

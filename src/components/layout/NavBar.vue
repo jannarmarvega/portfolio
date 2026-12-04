@@ -13,7 +13,7 @@ const sections = [
 ]
 
 const themes = [
-  'light', 'dark', 'cupcake', 'bumblebee', 'emerald', 'corporate',
+  'studio', 'light', 'dark', 'cupcake', 'bumblebee', 'emerald', 'corporate',
   'synthwave', 'retro', 'cyberpunk', 'valentine', 'halloween', 'garden',
   'forest', 'aqua', 'lofi', 'pastel', 'fantasy', 'wireframe', 'black',
   'luxury', 'dracula', 'cmyk', 'autumn', 'business', 'acid', 'lemonade',
@@ -24,12 +24,12 @@ const activeSection = ref('hero')
 const isScrolled = ref(false)
 const isMenuOpen = ref(false)
 const isThemeOpen = ref(false)
-const currentTheme = ref(localStorage.getItem('daisyui-theme') || 'dark')
+const currentTheme = ref(localStorage.getItem('portfolio-theme') || 'studio')
 
 function setTheme(theme) {
   currentTheme.value = theme
   document.documentElement.setAttribute('data-theme', theme)
-  localStorage.setItem('daisyui-theme', theme)
+  localStorage.setItem('portfolio-theme', theme)
   isThemeOpen.value = false
 }
 
@@ -222,7 +222,7 @@ function scrollTo(id) {
     &:hover,
     &.active {
       color: $color-text-heading;
-      background: rgba(108, 99, 255, 0.1);
+      background: color-mix(in srgb, var(--color-base-content, #fff) 7%, transparent);
     }
 
     &.active {
@@ -296,7 +296,7 @@ function scrollTo(id) {
   width: 38px;
   height: 38px;
   border-radius: $radius-full;
-  background: rgba(108, 99, 255, 0.1);
+  background: color-mix(in srgb, var(--color-base-content, #fff) 7%, transparent);
   border: none;
   color: $color-text-heading;
   cursor: pointer;
@@ -348,7 +348,7 @@ function scrollTo(id) {
   transition: all $transition-fast;
 
   &:hover {
-    background: rgba(108, 99, 255, 0.1);
+    background: color-mix(in srgb, var(--color-base-content, #fff) 7%, transparent);
   }
 
   &.active {
@@ -368,6 +368,7 @@ function scrollTo(id) {
   flex-shrink: 0;
   border: 2px solid $color-border;
 
+  &[data-theme="studio"] { background: linear-gradient(135deg, #f4f4ef 30%, #c6f432 30%, #c6f432 70%, #111113 70%); }
   &[data-theme="light"] { background: linear-gradient(135deg, #fff 30%, #3b82f6 30%, #3b82f6 70%, #fff 70%); }
   &[data-theme="dark"] { background: linear-gradient(135deg, #1d232a 30%, #641ae6 30%, #641ae6 70%, #1d232a 70%); }
   &[data-theme="cupcake"] { background: linear-gradient(135deg, #faf7f5 30%, #65c3c8 30%, #65c3c8 70%, #faf7f5 70%); }

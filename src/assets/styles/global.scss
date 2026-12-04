@@ -2,6 +2,41 @@
 @use 'mixins' as *;
 @use 'animations' as *;
 
+// "Studio" — the site's default light theme: warm paper, ink-black type and a
+// single acid-lime accent used sparingly. Same variable names as daisyUI 5, so
+// every component that reads var(--color-*) picks it up.
+[data-theme='studio'] {
+  color-scheme: light;
+  --color-base-100: #ffffff;
+  --color-base-200: #f4f4ef;
+  --color-base-300: #e6e6df;
+  --color-base-content: #111113;
+  --color-primary: #111113;
+  --color-primary-content: #2b2b30;
+  --color-secondary: #55555c;
+  --color-secondary-content: #ffffff;
+  --color-accent: #c6f432;
+  --color-accent-content: #111113;
+  --color-neutral: #111113;
+  --color-neutral-content: #f4f4ef;
+  --color-info: #2563eb;
+  --color-info-content: #ffffff;
+  --color-success: #15803d;
+  --color-success-content: #ffffff;
+  --color-warning: #d97706;
+  --color-warning-content: #111113;
+  --color-error: #dc2626;
+  --color-error-content: #ffffff;
+  --radius-selector: 9999px;
+  --radius-field: 9999px;
+  --radius-box: 1.25rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
 *,
 *::before,
 *::after {
@@ -49,7 +84,7 @@ ul {
 }
 
 ::selection {
-  background: rgba(108, 99, 255, 0.3);
+  background: color-mix(in srgb, var(--color-accent, #c6f432) 70%, transparent);
   color: $color-text-heading;
 }
 
