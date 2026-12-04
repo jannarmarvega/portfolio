@@ -7,7 +7,7 @@ $color-bg-alt: var(--color-base-300, #1a1a2e);
 $color-bg-card: var(--color-base-100, #16213e);
 $color-surface: var(--color-base-300, #1e1e30);
 $color-text: var(--color-base-content, #e2e8f0);
-$color-text-muted: var(--color-base-content, #94a3b8);
+$color-text-muted: color-mix(in srgb, var(--color-base-content, #94a3b8) 62%, transparent);
 $color-text-heading: var(--color-base-content, #f1f5f9);
 $color-border: var(--color-base-300, rgba(255, 255, 255, 0.08));
 $color-border-light: color-mix(in srgb, var(--color-base-content, #e2e8f0) 12%, transparent);
@@ -16,6 +16,7 @@ $color-gradient-start: var(--color-primary, #6c63ff);
 $color-gradient-end: var(--color-secondary, #3b82f6);
 
 $font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+$font-display: 'Inter Tight', 'Inter', system-ui, sans-serif;
 $font-mono: 'JetBrains Mono', 'Fira Code', monospace;
 
 $radius-sm: 8px;
@@ -24,10 +25,10 @@ $radius-lg: 16px;
 $radius-xl: 24px;
 $radius-full: 9999px;
 
-$shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
-$shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
-$shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
-$shadow-glow: 0 0 20px rgba(108, 99, 255, 0.3);
+$shadow-sm: 0 1px 3px rgba(17, 17, 19, 0.08);
+$shadow-md: 0 6px 20px rgba(17, 17, 19, 0.08);
+$shadow-lg: 0 18px 48px rgba(17, 17, 19, 0.12);
+$shadow-glow: 0 0 0 4px color-mix(in srgb, var(--color-accent, #c6f432) 60%, transparent);
 
 $content-max-width: 1200px;
 $nav-height: 70px;
